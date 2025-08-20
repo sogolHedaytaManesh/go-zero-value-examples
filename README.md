@@ -5,7 +5,7 @@ Based on the concepts from the article: [Zero Isn’t Always Hero: When Go’s D
 
 ---
 
-## 🗂 Repository Structure
+## Repository Structure
 ```
 go-zero-value-examples/
 ├── README.md
